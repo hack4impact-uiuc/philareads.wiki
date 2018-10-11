@@ -19,6 +19,8 @@ e.g. `hc/advice_14`
 git push
 ```
 Go open a PR and fill out a brief English description in the title, link to your issue via #
+WIP: English description
+When it's done..... change your title to RFR!!!
 
 ### 4. As you develop, push regularly so that we can see your updates!
 GO FORTH AND CODE! 🎉
