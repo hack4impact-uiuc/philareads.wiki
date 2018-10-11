@@ -6,12 +6,12 @@
 * Readings
 
 ## /parents
-* Advice
+* **Advice (Helena)**
 * Exercises (Call this Training?)
 
 ## Other things
-* Signup
-* Login
+* **Signup (Josh)**
+* **Login (Josh)**
 * Account settings
 * 404 Page
 * FAQ? Support? About PhilaREADS?
@@ -23,3 +23,4 @@
 * Footer
 * Loading splash screen / modal (e.g. insert reference link)
 * Empty states for things we may need (e.g. search results)
+* **Catalog (Alice)**
