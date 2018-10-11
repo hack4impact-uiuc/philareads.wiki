@@ -1,4 +1,4 @@
-# Pages
+# Routes
 
 ## /kids
 * Exercises (Is this the same as Games?)
@@ -24,3 +24,4 @@
 * Loading splash screen / modal (e.g. insert reference link)
 * Empty states for things we may need (e.g. search results)
 * **Catalog (Alice)**
+* Choose your grade page
