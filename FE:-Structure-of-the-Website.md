@@ -6,7 +6,7 @@
 * Readings
 
 ## /parents
-* **Advice (Helena)**
+* **Advice (Helena @hungryflamingcat)**
 * Exercises (Call this Training?)
 
 ## Other things
