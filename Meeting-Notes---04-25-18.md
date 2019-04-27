@@ -22,11 +22,11 @@ Time constraints limited the UX/UI to just the students' role.
 	  - these quizzes could remain private to their student group
 	  - these quizzes could be shared with other coaches
 	
- - Expand the analytics consumable by students (and potentially others like coaches and admins (Vip)?)
+ - Expand the analytics consumable by students (and potentially others like coaches and admins)
    - Currently, a student's past progress isn't really available
-   - For a student role, being able to tell whether a specific quiz has already been taken would be a nice feature (**probably needed for MVP? (Vip)**)
-   - Score on quizzes? (*this may be harmful to participation - worth asking domain experts/Lowell (Vip)*)
-   - ("Friends" attribute to student's role, allowing them to share badges received or quizzes done with one another (Vip))
+   - For a student role, being able to tell whether a specific quiz has already been taken would be a nice feature (**probably needed for MVP?**)
+   - Score on quizzes? (*this may be harmful to participation - worth asking domain experts/Lowell*)
+   - ("Friends" attribute to student's role, allowing them to share badges received or quizzes done with one another)
 
  - More than 3 badges?
 
